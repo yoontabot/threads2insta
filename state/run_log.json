@@ -1,12 +1,5 @@
 [
  {
-  "time": "2026-11-27 18:24",
-  "posted": [],
-  "failed": [],
-  "skipped": [],
-  "error": null
- },
- {
   "time": "2026-11-27 20:05",
   "posted": [],
   "failed": [],
@@ -517,6 +510,17 @@
  {
   "time": "2026-12-01 15:41",
   "posted": [],
+  "failed": [],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "time": "2026-12-01 18:58",
+  "posted": [
+   "https://www.threads.com/@yoonta.official/post/DgZn-P-E1v3",
+   "https://www.threads.com/@yoonta.official/post/DgZoZU4k7NC",
+   "https://www.threads.com/@yoonta.official/post/DgZpbrrk_tq"
+  ],
   "failed": [],
   "skipped": [],
   "error": null
