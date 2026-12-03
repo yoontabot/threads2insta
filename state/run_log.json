@@ -1,12 +1,5 @@
 [
  {
-  "time": "2026-11-28 15:14",
-  "posted": [],
-  "failed": [],
-  "skipped": [],
-  "error": null
- },
- {
   "time": "2026-11-28 16:32",
   "posted": [],
   "failed": [],
@@ -526,6 +519,13 @@
  },
  {
   "time": "2026-12-03 11:39",
+  "posted": [],
+  "failed": [],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "time": "2026-12-03 14:26",
   "posted": [],
   "failed": [],
   "skipped": [],
