@@ -1,12 +1,5 @@
 [
  {
-  "time": "2026-11-30 07:59",
-  "posted": [],
-  "failed": [],
-  "skipped": [],
-  "error": null
- },
- {
   "time": "2026-11-30 08:58",
   "posted": [
    "https://www.threads.com/@yoonta.official/post/DgV-LeLEzO-"
@@ -602,6 +595,13 @@
  },
  {
   "time": "2026-12-18 15:37",
+  "posted": [],
+  "failed": [],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "time": "2026-12-18 22:54",
   "posted": [],
   "failed": [],
   "skipped": [],
