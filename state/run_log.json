@@ -1,12 +1,5 @@
 [
  {
-  "time": "2026-12-01 15:41",
-  "posted": [],
-  "failed": [],
-  "skipped": [],
-  "error": null
- },
- {
   "time": "2026-12-01 18:58",
   "posted": [
    "https://www.threads.com/@yoonta.official/post/DgZn-P-E1v3",
@@ -606,6 +599,13 @@
  },
  {
   "time": "2026-12-22 17:55",
+  "posted": [],
+  "failed": [],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "time": "2026-12-23 01:48",
   "posted": [],
   "failed": [],
   "skipped": [],
