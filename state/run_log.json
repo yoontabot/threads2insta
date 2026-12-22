@@ -1,12 +1,5 @@
 [
  {
-  "time": "2026-12-01 13:17",
-  "posted": [],
-  "failed": [],
-  "skipped": [],
-  "error": null
- },
- {
   "time": "2026-12-01 15:41",
   "posted": [],
   "failed": [],
@@ -607,6 +600,13 @@
   "posted": [
    "https://www.threads.com/@yoonta.official/post/DhNUFLikzR9"
   ],
+  "failed": [],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "time": "2026-12-22 17:55",
+  "posted": [],
   "failed": [],
   "skipped": [],
   "error": null
