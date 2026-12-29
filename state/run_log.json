@@ -1,16 +1,5 @@
 [
  {
-  "time": "2026-12-06 03:02",
-  "posted": [
-   "https://www.threads.com/@yoonta.official/post/DgjFG-gk3KY",
-   "https://www.threads.com/@yoonta.official/post/DgjbeimE6-b",
-   "https://www.threads.com/@yoonta.official/post/DgjqBKJk5o9"
-  ],
-  "failed": [],
-  "skipped": [],
-  "error": null
- },
- {
   "time": "2026-12-06 09:07",
   "posted": [
    "https://www.threads.com/@yoonta.official/post/DgjqT0XkzQV"
@@ -602,6 +591,18 @@
   ],
   "failed": [
    "https://www.threads.com/@yoonta.official/post/Dhg3OmeEytH :: IG 17841440445343577/media_publish: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"아직 준비가 완료되지 않아 미디어를 게시할 수 없습니다. 잠시만 기다려주세요\",\"error_user_title\":\"게시할 수 없음\",\"fbtrace_id\":\"AJAdmeRtVqG-iA-JS45BpoS\"}}"
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "time": "2026-12-29 18:38",
+  "posted": [
+   "https://www.threads.com/@yoonta.official/post/DhhW620E5yF",
+   "https://www.threads.com/@yoonta.official/post/Dhhr1ffE_Hz"
+  ],
+  "failed": [
+   "https://www.threads.com/@yoonta.official/post/Dhg3OmeEytH :: Command '['git', 'commit', '-m', 'cards']' returned non-zero exit status 1."
   ],
   "skipped": [],
   "error": null
