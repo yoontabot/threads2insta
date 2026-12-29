@@ -1,16 +1,5 @@
 [
  {
-  "time": "2026-12-05 18:07",
-  "posted": [
-   "https://www.threads.com/@yoonta.official/post/DgjDcOdk1H-",
-   "https://www.threads.com/@yoonta.official/post/DgjEpdrk7TV",
-   "https://www.threads.com/@yoonta.official/post/DgjE62Nk67x"
-  ],
-  "failed": [],
-  "skipped": [],
-  "error": null
- },
- {
   "time": "2026-12-06 03:02",
   "posted": [
    "https://www.threads.com/@yoonta.official/post/DgjFG-gk3KY",
@@ -602,6 +591,18 @@
    "https://www.threads.com/@yoonta.official/post/DhfAnq3owc2"
   ],
   "failed": [],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "time": "2026-12-29 10:56",
+  "posted": [
+   "https://www.threads.com/@yoonta.official/post/Dhg3aDnk6mA",
+   "https://www.threads.com/@yoonta.official/post/Dhg3fucE_5v"
+  ],
+  "failed": [
+   "https://www.threads.com/@yoonta.official/post/Dhg3OmeEytH :: IG 17841440445343577/media_publish: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"아직 준비가 완료되지 않아 미디어를 게시할 수 없습니다. 잠시만 기다려주세요\",\"error_user_title\":\"게시할 수 없음\",\"fbtrace_id\":\"AJAdmeRtVqG-iA-JS45BpoS\"}}"
+  ],
   "skipped": [],
   "error": null
  }
