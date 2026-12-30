@@ -1,15 +1,5 @@
 [
  {
-  "time": "2026-12-07 08:25",
-  "posted": [
-   "https://www.threads.com/@yoonta.official/post/Dgn6BW1k3j0",
-   "https://www.threads.com/@yoonta.official/post/Dgn-lOaE_Fv"
-  ],
-  "failed": [],
-  "skipped": [],
-  "error": null
- },
- {
   "time": "2026-12-07 17:15",
   "posted": [
    "https://www.threads.com/@yoonta.official/post/DgoCrR_Eyhs",
@@ -610,6 +600,18 @@
   "posted": [
    "https://www.threads.com/@yoonta.official/post/DhjwrVGI3aq",
    "https://www.threads.com/@yoonta.official/post/Dhj2XV0IxS7"
+  ],
+  "failed": [
+   "https://www.threads.com/@yoonta.official/post/Dhg3OmeEytH :: Command '['git', 'commit', '-m', 'cards']' returned non-zero exit status 1."
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "time": "2026-12-31 00:13",
+  "posted": [
+   "https://www.threads.com/@yoonta.official/post/Dhj2f5uownY",
+   "https://www.threads.com/@yoonta.official/post/Dhj4-3fIxjh"
   ],
   "failed": [
    "https://www.threads.com/@yoonta.official/post/Dhg3OmeEytH :: Command '['git', 'commit', '-m', 'cards']' returned non-zero exit status 1."
